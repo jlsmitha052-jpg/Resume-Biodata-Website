@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fa;
+    color: #263238;
+}
+
+header {
+    background: #123b63;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+nav {
+    background: #087e8b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdf80;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 400px;
+}
+
+.hero h2 {
+    color: #123b63;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero h3 {
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #087e8b;
+    color: white;
+    padding: 12px 22px;
+    margin: 25px 8px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #123b63;
+}
+
+footer {
+    background: #123b63;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+.biodata-container {
+    max-width: 850px;
+    margin: 35px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.biodata-container h2 {
+    color: #087e8b;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #087e8b;
+    padding-bottom: 8px;
+}
+
+.biodata-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.biodata-container th,
+.biodata-container td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.biodata-container th {
+    background: #123b63;
+    color: white;
+}
+
+.biodata-container ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.biodata-container button {
+    background: #087e8b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Responsive Website Design */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 25px 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .resume-container,
+    .biodata-container {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px !important;
+    }
+
+    .btn {
+        margin: 10px 5px;
+    }
+}
+
+/* Print Design */
+
+@media print {
+    nav, footer, button {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .resume-container,
+    .biodata-container {
+        box-shadow: none;
+        margin: 0;
+    }
+}
+
+/* Resume Page Layout Fix */
+
+.resume-container {
+    max-width: 900px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.resume-container section {
+    margin-bottom: 25px;
+}
+
+.resume-container h2 {
+    color: #087e8b;
+    border-bottom: 2px solid #087e8b;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.resume-container p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.resume-container table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.resume-container th,
+.resume-container td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.resume-container th {
+    background: #123b63;
+    color: white;
+}
+
+.resume-container ul {
+    padding-left: 25px;
+    line-height: 1.8;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .resume-container {
+        width: 95%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .resume-container table {
+        font-size: 12px;
+    }
+
+    .resume-container th,
+    .resume-container td {
+        padding: 6px;
+    }
+}
